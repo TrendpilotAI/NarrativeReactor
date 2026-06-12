@@ -64,7 +64,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
     "supertest": "^7.2.2",
-    "tsx": "^4.21.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.9.3",
     "vitest": "^4.1.0"
   }
